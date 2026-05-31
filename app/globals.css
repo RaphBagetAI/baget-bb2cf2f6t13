@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans&family=Space+Grotesk:wght@700&display=swap');
+
+:root {
+  --color-warm-white: #FFF8F0;
+  --color-coral: #FF6B4A;
+  --color-electric-yellow: #FFD23F;
+  --color-deep-navy: #1B2A4A;
+  --border-radius: 16px;
+  --shadow-pop: 0 8px 24px rgba(255, 107, 74, 0.15);
+}
+
+body {
+  margin: 0;
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--color-warm-white);
+  color: var(--color-deep-navy);
+}
+
+h1, h2, h3 {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.card {
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-pop);
+}
+
+.text-coral {
+  color: var(--color-coral);
+}
+
+.text-electric-yellow {
+  color: var(--color-electric-yellow);
+}
+
+.text-deep-navy {
+  color: var(--color-deep-navy);
+}
+
+button {
+  border-radius: var(--border-radius);
+  background-color: var(--color-coral);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 12px 24px;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e05c3f;
+}
